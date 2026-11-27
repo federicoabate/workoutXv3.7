@@ -1,37 +1,15 @@
-FITLOCAL — GUIDA INSTALLAZIONE IPHONE
+WorkoutX v3.2 — aggiornamento retrocompatibile della v3.1
 
-1. Il file ZIP contiene il codice sorgente. Non aprire index.html direttamente dall'app File: IndexedDB può funzionare, ma Service Worker/offline richiede HTTPS.
-2. Pubblica il contenuto della cartella fitlocal su un hosting statico HTTPS gratuito (per esempio GitHub Pages, Cloudflare Pages o Netlify). L'hosting contiene solo il codice dell'app, NON i dati degli allenamenti.
-3. Apri l'indirizzo HTTPS con Safari su iPhone mentre sei online.
-4. Safari: Condividi > Aggiungi alla schermata Home > Aggiungi (in alcune versioni: Apri come app web).
-5. Avvia WorkoutX dall'icona della Home, attendi il caricamento iniziale e prova in modalità aereo. Non usare la scheda Safari al posto dell'app installata per il diario principale.
-6. Tutti i programmi, gli esercizi e lo storico sono memorizzati in IndexedDB nello spazio dell'app sul dispositivo. Non cancellare dati dei siti web, non rimuovere l'app senza aver fatto un backup.
-7. In Impostazioni > Esporta backup: scegli una password forte e salva il file JSON tramite il foglio di condivisione nell'app File, possibilmente nella sezione Sul mio iPhone. Se perdi la password, il backup cifrato non è recuperabile.
-8. Ripeti il backup dopo ogni sessione importante. Mantieni anche una copia indipendente, per esempio su un computer o chiavetta. La sola memoria del telefono non protegge dal furto o dal guasto del telefono.
-9. Per ripristinare: Impostazioni > Importa backup, seleziona il file, inserisci la password se richiesta e conferma. ATTENZIONE: sostituisce i dati correnti.
-10. Il timer usa l'orologio del dispositivo, ma iOS può sospendere l'app in background: non sono implementate notifiche locali di fine recupero.
+- Sostituiti il vecchio grafico del tempo e la sezione Stress settimanale con Durata allenamenti e Stress, ISS calcolato come somma degli ISG giornalieri, soglia 7,5 e sei indicatori.
+- Medie settimanali basate soltanto sulle settimane con allenamenti.
+- Conservata la finestra Intensità e Recupero, aggiornate le spiegazioni con tabella.
+- Metodo BIA/DEXA per le misurazioni corporee; misure precedenti trattate come BIA. I valori originali rimangono salvati; FM e FFM corretti sono calcolati in lettura e utilizzati nei grafici.
+- Le misurazioni storiche restano modificabili dallo Storico valori corporei.
+- Carico BW dei nuovi set precompilato con il peso corporeo disponibile, non modificabile; dati già registrati conservati.
+- Input Valore/Reps con digitazione continua e badge record aggiornati senza perdere il focus.
+- Versione visibile v3.2 e cache PWA aggiornata.
 
-LIMITI DELLA PRIMA VERSIONE
-- Nessuna verifica end-to-end su iPhone reale eseguita.
-- Le sessioni in corso non sono ancora salvate automaticamente se iOS termina il processo: completa e salva la sessione prima di chiudere l'app.
-- Non è previsto un sistema di sincronizzazione multi-dispositivo.
-- I dati IndexedDB non sono cifrati separatamente dall'archiviazione iOS; il backup può essere cifrato con password.
-- La PWA può essere soggetta alle politiche di eliminazione dei dati locali di iOS: i backup sono indispensabili.
-- Le statistiche di carico distinguono kg e BW+kg; BW+kg è il solo sovraccarico, non il peso totale. RM e percentuali sono memorizzati, ma non convertiti automaticamente in kg.
+Database IndexedDB e formato di esportazione JSON non modificati. Le misurazioni BIA sono corrette secondo una convenzione personalizzata (+4 punti percentuali di FM), non una stima clinica validata.
 
-PERSONALIZZAZIONE: tema scuro, arancione #F76C32 e icone PNG per iPhone.
-
-WorkoutX v6 (test):
-- Grafico aggiuntivo del volume per ogni esercizio: somma dei kg effettivi x ripetizioni di tutti i set completati, per allenamento. Per BW puro, durata e distanza senza kg il volume in kg x reps è zero.
-- 1RM stimato dal PR storico dell'esercizio (massimo carico in kg, a parità di carico massimo reps; set 1-15 reps), oppure 1RM manuale. I set in RM/% salvano i kg calcolati nel momento del completamento.
-- Nuovi esercizi durante una sessione: manuali o da archivio, senza modificare il programma originale.
-- Suggerimenti testuali accessibili tramite pulsante a tendina e lista scorrevole, senza bloccare la digitazione.
-- Cache offline aggiornata a v6. Prima di aggiornare l'app principale esportare un backup.
-
-Versione v9: set comprimibili, editor set compatto, suggerimenti disattivati per carico già inserito, PR e stima 1RM allineati al filtro statistiche.
-
-
-WorkoutX v1.3 BETA (02/11/2026)
-Aggiornamento sperimentale. Prima di sostituire la versione principale, conservare il backup della v1.2 e verificare il ripristino su un repository di prova. Il formato JSON schema 1 e IndexedDB fitlocal-v1 sono mantenuti. Nuovi campi opzionali: profile, bodyHistory, favorite. Non e stata verificata la compatibilita con ogni possibile backup reale.
-
-WorkoutX v1.4: set effettivi separati, inizialmente non eseguiti, propagazione solo ai successivi non eseguiti, sezione completati, gestione rapida e timer rimosso.
+WorkoutX v3.3: radar con medie, storico impostazioni, stima TDEE e bilancio calorico, rapporti macro/BW, correzione Fixed Reps e titolo Peso corporeo.
+WorkoutX v3.4: effetto residuo, formulario e legenda TDEE, soglie allineate e accesso da Statistiche.

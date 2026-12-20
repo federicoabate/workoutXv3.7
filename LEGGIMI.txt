@@ -13,3 +13,7 @@ Database IndexedDB e formato di esportazione JSON non modificati. Le misurazioni
 
 WorkoutX v3.3: radar con medie, storico impostazioni, stima TDEE e bilancio calorico, rapporti macro/BW, correzione Fixed Reps e titolo Peso corporeo.
 WorkoutX v3.4: effetto residuo, formulario e legenda TDEE, soglie allineate e accesso da Statistiche.
+
+WorkoutX v3.5: Calorie residue, NEAT ed EPOC, legenda e formulario aggiornati.
+
+WorkoutX v3.6: sonno giornaliero univoco, sonno riposo precedente, recupero pregresso ISG, recupero drop set e storico completo massa muscolare.

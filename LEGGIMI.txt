@@ -17,3 +17,8 @@ WorkoutX v3.4: effetto residuo, formulario e legenda TDEE, soglie allineate e ac
 WorkoutX v3.5: Calorie residue, NEAT ed EPOC, legenda e formulario aggiornati.
 
 WorkoutX v3.6: sonno giornaliero univoco, sonno riposo precedente, recupero pregresso ISG, recupero drop set e storico completo massa muscolare.
+
+
+v3.6.2: fattore di recupero dopo il riposo corretto in base al sonno precedente; aggiornate formule e spiegazioni.
+
+WorkoutX v3.7: intensità elevata a 1,5, fattore sonno elevato a 0,6, memoria dello stress residuo al 50% giornaliero anche nei riposi; soglia ISS 7,5 invariata. Formule e spiegazioni aggiornate.
